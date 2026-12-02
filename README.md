@@ -234,6 +234,8 @@ Looking for something specific? Search the live catalog with the [MCP server](do
 
 ## Use it with an AI assistant
 
+[![Signal Lab MCP connector](https://glama.ai/mcp/connectors/io.github.QDThead/signal-lab/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.QDThead/signal-lab)
+
 The Signal Lab MCP server is free, read-only and needs no API key or sign-in:
 
 ```
