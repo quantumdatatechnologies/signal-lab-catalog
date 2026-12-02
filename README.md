@@ -8,6 +8,8 @@ This repository holds the open part: a catalog snapshot you can download, the pu
 
 ## Connect the MCP server
 
+[![Signal Lab MCP connector](https://glama.ai/mcp/connectors/io.github.QDThead/signal-lab/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.QDThead/signal-lab)
+
 Endpoint: `https://signal-lab.qdt.ai/api/mcp` (streamable HTTP, **no authentication**, 27 read-only tools).
 
 **Claude Code**
