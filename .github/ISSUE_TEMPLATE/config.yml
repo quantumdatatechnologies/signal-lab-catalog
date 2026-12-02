@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Ask or share in Discussions
+    url: https://github.com/quantumdatatechnologies/signal-lab-catalog/discussions
+    about: Questions, ideas and how you use the catalog
   - name: Email
     url: mailto:signal-lab@qdt.ai
     about: Prefer email? Write to signal-lab@qdt.ai

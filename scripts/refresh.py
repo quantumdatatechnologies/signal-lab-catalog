@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Regenerate data/catalog.json and data/catalog.csv from the public Signal Lab MCP server.
+"""Regenerate data/catalog.json and data/catalog.csv from the public Signal Lab MCP server,
+then rebuild README.md and lists/ from them (scripts/build_lists.py).
 
 Standard library only. No authentication. Usage: python3 scripts/refresh.py
 """
@@ -62,6 +63,16 @@ def main():
         w.writeheader()
         w.writerows(rows)
     print("wrote %d entries (generated %s)" % (len(rows), res.get("generated")))
+    # Rebuild the browsable README and lists/ from the fresh snapshot.
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import build_lists
+    sys.argv = [sys.argv[0]]
+    build_lists.main()
+    # In the scheduled workflow, stage the generated files so its "git add data" commit step includes them.
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        import subprocess
+        root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+        subprocess.run(["git", "add", "README.md", "lists"], cwd=root, check=True)
 
 
 if __name__ == "__main__":

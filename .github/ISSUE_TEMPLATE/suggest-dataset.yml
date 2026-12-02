@@ -1,7 +1,11 @@
-name: Suggest a dataset
+name: Suggest a data source
 description: Suggest a free or free-to-start data source for the catalog
 labels: ["suggestion"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping the list grow. We only list sources whose terms we have read, and we do not accept sponsored or paid placements. Please do not suggest sources that mainly publish personal data about individuals.
   - type: input
     id: name
     attributes: { label: Name of the source }
@@ -12,12 +16,18 @@ body:
     validations: { required: true }
   - type: input
     id: licence
-    attributes: { label: Licence or terms link }
+    attributes: { label: Licence or terms link, description: "Where the provider states how the data may be reused." }
+    validations: { required: true }
   - type: dropdown
     id: auth
     attributes:
       label: Sign-up needed
       options: ["None", "Free key or account", "Not sure"]
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Closest topic
+      options: ["Prices, FX or crypto", "Fundamentals or filings", "Central bank, macro or public finance", "Alternative data", "Energy", "Agriculture or food", "Transport or shipping", "Weather or climate", "Research", "Other"]
   - type: textarea
     id: why
-    attributes: { label: What is it good for? }
+    attributes: { label: "What is it good for?", description: "Coverage, update frequency and any limits you know of." }
