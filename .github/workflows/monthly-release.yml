@@ -1,0 +1,28 @@
+name: Monthly snapshot release
+on:
+  schedule:
+    - cron: "30 7 1 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create the YYYY-MM snapshot release if it does not exist
+        run: |
+          echo '${{ github.token }}' | gh auth login --with-token
+          TAG="$(date -u +%Y-%m)"
+          if gh release view "$TAG" >/dev/null 2>&1; then echo "release $TAG exists"; exit 0; fi
+          cat > notes.md <<NOTES
+          Monthly snapshot of the Signal Lab catalog as of $(date -u +%Y-%m-%d).
+
+          - \`catalog.json\` and \`catalog.csv\`: the full catalog snapshot (CC BY 4.0 for the compilation; every listed source keeps its own licence, see the licence columns).
+          - Browse it as an awesome-style list in the README and \`lists/\`.
+          - The live catalog is at https://signal-lab.qdt.ai and is the source of truth.
+
+          Cite: https://doi.org/10.5281/zenodo.24401248
+          NOTES
+          gh release create "$TAG" data/catalog.json data/catalog.csv \
+            --title "$TAG snapshot" --notes-file notes.md --target "${GITHUB_SHA}"
