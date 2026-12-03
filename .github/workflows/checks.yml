@@ -1,0 +1,20 @@
+name: Checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: README and lists match the data snapshot
+        run: python3 scripts/build_lists.py --check
+      - name: No secrets or internal content
+        run: bash scripts/check-no-internal-content.sh
+      - name: ML methods library
+        run: python3 scripts/check_ml_methods.py
