@@ -28,6 +28,8 @@ Market data, filings, crypto, alternative data, plus tools, models and agent rec
 
 - [Québec non-financial cooperatives: administrative data (Ministère de l'Économie, de l'Innovation et de l'Énergie)](https://www.donneesquebec.ca/recherche/dataset/donnees-administratives-des-cooperatives-non-financieres) - Administrative records for active non-financial cooperatives in Québec: legal name, Québec enterprise number (NEQ), date of incorporation, cooperative category, sector… `CC-BY-4.0` · 🟢 no key
 - [South Australian compulsory third party (CTP) insurance scheme data (CTP Regulator)](https://data.sa.gov.au/data/dataset/scheme-data-dashboard) - Data behind the South Australian CTP Regulator's scheme dashboard: claims reported and lodged by accident year, injury severity and body region, claimant role, age and… `CC-BY-4.0` · 🟢 no key
+- [US Federal Reserve Board H.10 release notices feed (RSS)](https://www.federalreserve.gov/releases/h10/) - The Federal Reserve Board's RSS feed of notices for the H.10 release of daily rates for major currencies against the US dollar: data availability, corrections to… `custom terms` · 🟢 no key
+- [US Federal Reserve Board H.15 release notices feed (RSS)](https://www.federalreserve.gov/releases/h15/) - The Federal Reserve Board's RSS feed of notices for the H.15 selected interest rates release (federal funds, Treasury, commercial paper and other rates): data… `custom terms` · 🟢 no key
 
 ### Fundamentals
 

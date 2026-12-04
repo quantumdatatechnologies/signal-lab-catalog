@@ -8,6 +8,7 @@ Working papers, reports and open research sources.
 
 - [AlphaFold Protein Structure Database](https://alphafold.ebi.ac.uk/) - Predicted 3D protein structures and metadata from AlphaFold DB under CC BY 4.0. Database releases add and update predicted structures (home/FAQ). `CC-BY-4.0` · 🟢 no key
 - [arXiv API](https://info.arxiv.org/help/api/index.html) - E-prints posted to arXiv across its subject categories, for example q-fin (quantitative finance) and econ (economics). A query returns at most 2,000 results per call and… `CC0-1.0` · 🟢 no key
+- [arXiv quantitative finance (q-fin) new-submission RSS feed](https://arxiv.org/list/q-fin/new) - A daily RSS feed of new quantitative finance preprints with titles and abstracts across nine q-fin categories, from computational finance and portfolio management to… `CC0-1.0` · 🟢 no key
 - [Assemblée nationale Open Data](https://data.assemblee-nationale.fr/) - French National Assembly members, mandates and legislative work as open data dumps. `custom terms` · 🟢 no key
 - [Austrian Parliament open data (Parlament Österreich)](https://www.parlament.gv.at/recherchieren/open-data/daten-und-lizenz/index.html) - Austrian Parliament: parliamentary items, members and proceedings, as open datasets and JSON. `CC-BY-4.0` · 🟢 no key
 - [BacDive (DSMZ) bacterial diversity API](https://bacdive.dsmz.de/) - DSMZ BacDive strain, taxonomy and sequence metadata via a keyless API. `custom terms` · 🟢 no key
