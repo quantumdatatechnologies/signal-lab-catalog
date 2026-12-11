@@ -2,8 +2,8 @@
  "meta": {
   "source": "https://signal-lab.qdt.ai/api/mcp",
   "tool": "export_catalog",
-  "generated": "2026-12-10T05:16:47.664Z",
-  "count": 2370,
+  "generated": "2026-12-11T05:24:20.576Z",
+  "count": 2368,
   "notice": "Information presented for educational purposes only. Free tiers, limits, and licenses belong to the providers and may change. Users must verify and follow each provider's terms.",
   "licence": "CC BY 4.0 for the compilation; each source keeps its own licence (see licence columns)"
  },
@@ -4858,27 +4858,6 @@
    "tasks": "realtime; coastguard; canada; atom; news; ports; realtime-ports",
    "last_verified": "2026-11-24",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
-  },
-  {
-   "id": "canadian-forces-past-operations-database",
-   "name": "Canadian Forces Past Operations Database",
-   "url": "https://open.canada.ca/data/en/dataset/c3893f29-43c7-4f34-ac7e-3ee8aefc2af1",
-   "licence": "OGL-Canada-2.0",
-   "licence_url": "https://open.canada.ca/en/open-government-licence-canada",
-   "licence_note": "OGL-Canada-2.0: the dataset record names the \"Open Government Licence - Canada\", which grants a worldwide, royalty-free licence to use the information \"including for commercial purposes\" with source acknowledgement. Signal Lab links only.",
-   "auth": "none",
-   "badge": "Free",
-   "category": "Global Macro",
-   "domain": "Global Macro",
-   "type": "Dataset",
-   "description": "A record of more than 400 international military operations the Canadian Forces have taken part in since 1945, with dates, locations and mission type. Update frequency: Annual. Format: CSV on the Open Government Portal. Scope: Canada.",
-   "free_tier_limits": "Free, no key. open.canada.ca dataset record with downloadable resources.",
-   "rate_limits": "Not stated.",
-   "docs_url": "https://open.canada.ca/data/en/dataset/c3893f29-43c7-4f34-ac7e-3ee8aefc2af1",
-   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/canadian-forces-past-operations-database",
-   "tasks": "military-deployment-history; operations-research",
-   "last_verified": "2026-12-09",
-   "attribution": "Required under the Open Government Licence - Canada: acknowledge Department of National Defence (DND) / Canadian Armed Forces as the source."
   },
   {
    "id": "canadian-ice-service",
@@ -33796,27 +33775,6 @@
    "tasks": "osint; geospatial; maps; bulk-data; per-theme-licence; files",
    "last_verified": "2026-11-18",
    "attribution": "Required per source per the attribution guide; some sources require specific credit lines (e.g. the OpenStreetMap ODbL attribution, or Foursquare's NOTICE.txt)."
-  },
-  {
-   "id": "pa-x-peace-agreements-database",
-   "name": "PA-X Peace Agreements Database (PeaceRep, University of Edinburgh)",
-   "url": "https://www.peaceagreements.org/",
-   "licence": "CC-BY-NC-SA-4.0",
-   "licence_url": "https://www.peaceagreements.org/media/documents/Terms_of_Use.pdf",
-   "licence_note": "Non-commercial use only. CC-BY-NC-SA-4.0: the PA-X terms of use say the content is provided under a \"Creative Commons AttributionNonCommercialShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)\" and that \"commercial use is strictly prohibited\"; they also say \"you may not copy or re-utilise either of the Databases in their entirety or a substantial part of them\" (the terms PDF runs some words together). Signal Lab links only.",
-   "auth": "none",
-   "badge": "Free",
-   "category": "OSINT",
-   "domain": "OSINT",
-   "type": "Dataset",
-   "description": "Coded database of peace agreements signed since 1990 in intrastate and interstate conflicts, with gender, local-agreement and amnesty sub-collections (PA-X v10). Update frequency: Periodic versions. Format: Free search and downloads on the project site. Scope: Global.",
-   "free_tier_limits": "Non-commercial use only. Free search and downloads; no key.",
-   "rate_limits": "Not stated.",
-   "docs_url": "https://www.peaceagreements.org/",
-   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/pa-x-peace-agreements-database",
-   "tasks": "peace-process-tracking; conflict-resolution-research; non-commercial",
-   "last_verified": "2026-12-09",
-   "attribution": "Required under CC BY-NC-SA 4.0: credit PeaceRep, University of Edinburgh as the source."
   },
   {
    "id": "pacioos-erddap",
