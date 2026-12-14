@@ -6,6 +6,7 @@ Working papers, reports and open research sources.
 
 [← Back to the README](../README.md)
 
+- [ACAPS datasets and API: INFORM Severity Index, humanitarian access, and country core datasets (Afghanistan, Yemen and others)](https://www.acaps.org/en/data) - ACAPS's data page lists its datasets (INFORM Severity Index, humanitarian access, protection risks, a seasonal events calendar, and country core datasets for Afghanistan… `CC-BY-NC-ND-4.0` · 🟡 no key for part
 - [Accuracy of forecasts in strategic intelligence (Canada)](https://open.canada.ca/data/en/dataset/d5f7f93b-f757-42ef-b468-1d3791d97d94) - Research dataset of 1,514 Canadian strategic-intelligence forecasts with analyst experience, difficulty, importance, outcome and Brier accuracy scores (PNAS 2014 study).… `OGL-Canada-2.0` · 🟢 no key
 - [Acoustic signals of unmanned aerial vehicles and speech recorded outdoors (12 drones, Poland)](https://zenodo.org/records/15190811) - About 12 GB of outdoor microphone recordings of 12 consumer and enterprise drones (DJI Mavic, Mini, Phantom, Matrice 300 and others), plus speech recorded with a drone… `CC-BY-4.0` · 🟢 no key
 - [AlphaFold Protein Structure Database](https://alphafold.ebi.ac.uk/) - Predicted 3D protein structures and metadata from AlphaFold DB under CC BY 4.0. Database releases add and update predicted structures (home/FAQ). `CC-BY-4.0` · 🟢 no key
@@ -75,6 +76,7 @@ Working papers, reports and open research sources.
 - [Flora e Funga do Brasil — official checklist (JBRJ, Darwin Core Archive)](https://ipt.jbrj.gov.br/jbrj/resource?r=lista_especies_flora_brasil) - Brazil's official checklist of plant, alga and fungus names as a Darwin Core archive. frequently re-versioned. `CC-BY-4.0` · 🟢 no key
 - [FlyBase annotation releases](https://flybase.org/) - Drosophila genome annotation releases and gene tables from FlyBase under CC BY 4.0. FlyBase issues periodic releases; releases/current/ points at the current Drosophila… `CC-BY-4.0` · 🟢 no key
 - [FoodOn food ontology](https://foodon.org/) - Food products, processes and packaging ontology (OWL) under CC BY 4.0. Periodic ontology releases; the PURL https://purl.obolibrary.org/obo/foodon.owl is a stable path… `CC-BY-4.0` · 🟢 no key
+- [Fragile States Index (Fund for Peace): annual state fragility indicator scores by country, Excel downloads](https://fragilestatesindex.org/excel/) - The Fund for Peace's Fragile States Index download page: one Excel file per year of country scores on cohesion, economic, political and social indicators, including… `CC-BY-NC-SA-4.0` · 🟢 no key
 - [French Senate Open Data](https://data.senat.fr/) - French Senate members, legislation, amendments and questions as open data files. `custom terms` · 🟢 no key
 - [GENCODE gene annotation releases](https://www.gencodegenes.org/) - Human and mouse gene annotation files (GTF, GFF3, FASTA) from GENCODE. `custom terms` · 🟢 no key
 - [Gene Ontology API](https://api.geneontology.org/) - GO terms and annotations describing gene product function (biological process, molecular function, cellular component), confirmed live today via a term query… `CC-BY-4.0` · 🟢 no key
