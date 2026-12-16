@@ -1,0 +1,15 @@
+{
+  "name": "signal-lab",
+  "description": "Signal Lab's Claude Code plugin: free finance, economics and research data sources and a remote MCP server.",
+  "owner": {
+    "name": "Quantum Data Technologies Ltd.",
+    "email": "signal-lab@qdt.ai"
+  },
+  "plugins": [
+    {
+      "name": "signal-lab",
+      "source": "./plugins/signal-lab",
+      "description": "Find free finance, economics and research data sources in Signal Lab, a growing catalog updated daily, with each source's licence, key requirement and latest reachability check, through Signal Lab's free remote MCP server."
+    }
+  ]
+}
