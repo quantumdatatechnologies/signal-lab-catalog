@@ -2,7 +2,7 @@
  "meta": {
   "source": "https://signal-lab.qdt.ai/api/mcp",
   "tool": "export_catalog",
-  "generated": "2026-12-19T03:50:08.619Z",
+  "generated": "2026-12-20T04:34:36.403Z",
   "count": 2628,
   "notice": "Information presented for educational purposes only. Free tiers, limits, and licenses belong to the providers and may change. Users must verify and follow each provider's terms.",
   "licence": "CC BY 4.0 for the compilation; each source keeps its own licence (see licence columns)"
@@ -24256,7 +24256,7 @@
    "type": "Dataset",
    "description": "Daily port-call counts, capacity by vessel type and preliminary trade-volume estimates for 2,065 ports, plus daily transit calls and trade estimates for 28 major chokepoints, both updated weekly on Tuesdays at 9am ET. The Daily Chokepoints Data layer's most recent record was dated 2026-10-25 when queried on 2026-11-04, about ten days behind the check date. Disruption overlays draw on GDACS natural-hazard alerts and other reported events.",
    "free_tier_limits": "Keyless ArcGIS REST queries and direct downloads of the Daily Port Activity and Daily Chokepoints Data feature layers, updated weekly on Tuesdays at 9am ET. No download quota is stated.",
-   "rate_limits": "Not stated",
+   "rate_limits": "ArcGIS REST API enforces a 6,000 request-units quota per window (HTTP/JSON 429 \"API calls quota exceeded\"); fetch small resultRecordCount pages with narrow outFields and backoff on 429.",
    "docs_url": "https://portwatch.imf.org/pages/data-and-methodology",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/imf-portwatch",
    "tasks": "osint; maritime; geospatial; time-series; ais",
