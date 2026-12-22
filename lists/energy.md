@@ -6,6 +6,7 @@ Oil, gas, power, renewables and emissions.
 
 [← Back to the README](../README.md)
 
+- [Alberta historical energy royalty revenue (Energy and Minerals)](https://open.alberta.ca/opendata/historical-royalty-revenue) - Historical provincial royalty revenue from crude oil, natural gas, bitumen and minerals published by Alberta Energy and Minerals, as XLSX. `custom terms` · 🟢 no key
 - [Alberta oil sands royalty data by project](https://open.alberta.ca/opendata/alberta-oil-sands-royalty-data1) - Project-level oil sands royalty data that industry is legislated to supply, published by Alberta Energy and Minerals on the recommendation of the 2015 Royalty Review… `custom terms` · 🟢 no key
 - [Alberta powerlines (Base Features Access layer)](https://open.alberta.ca/opendata/gda-2f7ef4c4-ecdd-423e-a8e0-0ed3940140c2) - The Government of Alberta's authoritative powerline layer, part of the Base Features Access collection alongside railways, roads, cutlines and industrial facilities, as… `custom terms` · 🟢 no key
 - [ANEEL SIGA Generation Register](https://dadosabertos.aneel.gov.br/dataset/siga-sistema-de-informacoes-de-geracao-da-aneel) - Brazil's generation-plant register (operating, under construction, planned) with source, capacity, owner and location. `ODbL-1.0` · 🟢 no key
