@@ -36,6 +36,7 @@ Market data, filings, crypto, alternative data, plus tools, models and agent rec
 
 ### Financial
 
+- [ASIC company dataset: registered and deregistered Australian companies (ASIC)](https://data.gov.au/data/dataset/asic-companies) - Weekly register of companies registered with the Australian Securities and Investments Commission (ASIC), with company name, ACN, type, class, status, registration and… `CC-BY-3.0-AU` · 🟢 no key
 - [Average interest rates on U.S. Treasury securities (Treasury Fiscal Data)](https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/) - Monthly average interest rates on marketable and non-marketable U.S. Treasury securities (bills, notes, bonds and others) from the Treasury Fiscal Data API as JSON. `custom terms` · 🟢 no key
 - [Canada Consolidated Revenue Fund term deposits (PSPC)](https://open.canada.ca/data/en/dataset/c31a17df-9964-4565-ad3f-42bcd82dba59) - Government of Canada Consolidated Revenue Fund term deposit transactions with principal amounts, interest rates, and maturities, published by PSPC as CSV. `OGL-Canada-2.0` · 🟢 no key
 - [Canada SME financial performance benchmarks 2024 (ISED)](https://open.canada.ca/data/en/dataset/3f9e1080-4a08-4c0f-ace7-1b94a1afd61d) - Industry-level revenue, expense, profitability and balance-sheet financial performance benchmarks for Canadian small and medium businesses from ISED (2024), as CSV. `OGL-Canada-2.0` · 🟢 no key
