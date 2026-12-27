@@ -2,8 +2,8 @@
  "meta": {
   "source": "https://signal-lab.qdt.ai/api/mcp",
   "tool": "export_catalog",
-  "generated": "2026-12-26T03:20:32.958Z",
-  "count": 2906,
+  "generated": "2026-12-26T17:33:37.903Z",
+  "count": 2929,
   "notice": "Information presented for educational purposes only. Free tiers, limits, and licenses belong to the providers and may change. Users must verify and follow each provider's terms.",
   "licence": "CC BY 4.0 for the compilation; each source keeps its own licence (see licence columns)"
  },
@@ -1435,6 +1435,27 @@
    "tasks": "research-grey-literature; amazon; gold-mining; deforestation; remote-sensing",
    "last_verified": "2026-11-23",
    "attribution": "Required under CC BY 4.0: cite the depositors and the Zenodo record (DOI) and indicate any changes."
+  },
+  {
+   "id": "ambassador-bridge-detroit-windsor-live-cams",
+   "name": "Ambassador Bridge (Detroit–Windsor) Live Border Cams",
+   "url": "https://www.ambassadorbridge.com/",
+   "licence": "Custom",
+   "licence_url": "https://www.ambassadorbridge.com/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Ambassador Bridge (Detroit–Windsor) Live Border Cams page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Official Ambassador Bridge operator portal streaming live cameras for traffic traveling into the United States and into Canada across North America's busiest international commercial border bridge. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://www.ambassadorbridge.com/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/ambassador-bridge-detroit-windsor-live-cams",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; ambassador; bridge; detroit",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Ambassador Bridge (Detroit–Windsor) Live Border Cams as the source."
   },
   {
    "id": "amf-quebec-financial-institutions-credit-agencies",
@@ -3239,7 +3260,7 @@
    "docs_url": "https://catalogue.data.gov.bc.ca/dataset/coastal-bc-anchorages",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/bc-coastal-anchorages",
    "tasks": "ports; anchorages; canada; british-columbia; wfs",
-   "last_verified": "2026-11-21",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -3344,7 +3365,7 @@
    "docs_url": "https://catalogue.data.gov.bc.ca/dataset/ferry-terminals",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/bc-ferry-terminals",
    "tasks": "ports; ferry-terminals; port-infrastructure; canada; british-columbia; wfs",
-   "last_verified": "2026-11-21",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -3491,7 +3512,7 @@
    "docs_url": "https://catalogue.data.gov.bc.ca/dataset/bc-ports-and-terminals",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/bc-ports-and-terminals",
    "tasks": "ports; terminals; port-infrastructure; canada; british-columbia; wfs",
-   "last_verified": "2026-11-21",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -4776,6 +4797,27 @@
    "attribution": "Cite BLS (as stated in this row's license note)"
   },
   {
+   "id": "blue-water-bridge-port-huron-sarnia-cameras",
+   "name": "Blue Water Bridge (Port Huron–Sarnia) Traffic & Cameras",
+   "url": "https://bluewaterbridge.ca/traffic/",
+   "licence": "Custom",
+   "licence_url": "https://bluewaterbridge.ca/traffic/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Blue Water Bridge (Port Huron–Sarnia) Traffic & Cameras page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Official Federal Bridge Corporation Blue Water Bridge traffic page displaying live crossing conditions and bridge plaza camera feeds between Sarnia, Ontario and Port Huron, Michigan. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://bluewaterbridge.ca/traffic/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/blue-water-bridge-port-huron-sarnia-cameras",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; blue; water; bridge",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Blue Water Bridge (Port Huron–Sarnia) Traffic & Cameras as the source."
+  },
+  {
    "id": "bluesky-public-appview-api",
    "name": "Bluesky public AppView API",
    "url": "https://docs.bsky.app/docs/category/http-reference",
@@ -5238,6 +5280,27 @@
    "attribution": "Required under CC BY-ND 3.0: credit the Ministry of Development, Industry, Trade and Services (MDIC), Brazil."
   },
   {
+   "id": "bremerhaven-ports-weser-webcams",
+   "name": "City & Ports of Bremerhaven Live Webcams",
+   "url": "https://www.bremerhaven.de/de/webcams/webcams.35084.html",
+   "licence": "CC-BY-NC-ND-3.0",
+   "licence_url": "https://www.bremerhaven.de/de/webcams/webcams.35084.html",
+   "licence_note": "Non-commercial use only. CC-BY-NC-ND-3.0 (Needs review): the City of Bremerhaven webcams page footer states verbatim: \"Die Texte auf dieser Seite stehen grundsätzlich unter der Lizenz »Creative Commons Namensnennung - Nicht-kommerziell - Keine Bearbeitung 3.0« (CC BY-NC-ND 3.0).\" The same footer adds: \"Bilder, Dokumente und sonstige Medien auf dieser Seite dürfen grundsätzlich nicht frei verwendet werden (Alle Rechte vorbehalten).\" Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Official City of Bremerhaven webcam directory covering the Weser estuary, New Harbour (Neuer Hafen), and North Sea port approaches. Page notes Creative Commons Attribution-NonCommercial-NoDerivatives 3.0 (CC-BY-NC-ND-3.0); flagged non-commercial (D-086). Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Non-commercial use only. Free keyless public webcam page.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://www.bremerhaven.de/de/webcams/webcams.35084.html",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/bremerhaven-ports-weser-webcams",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; non-commercial; bremerhaven; ports",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit City of Bremerhaven (bremerhaven.de) as the source."
+  },
+  {
    "id": "brisbane-open-data-api",
    "name": "Brisbane City Council Open Data Portal (Opendatasoft catalogue API)",
    "url": "https://data.brisbane.qld.gov.au/pages/home/",
@@ -5444,7 +5507,7 @@
    "docs_url": "https://www.arcgis.com/home/item.html?id=4f22ac75a7b741499d2f98741e7ff548",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/bts-ntad-ferry-terminals",
    "tasks": "ports; bts; ntad; ferry-terminals; port-infrastructure; united-states; arcgis",
-   "last_verified": "2026-11-21",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -5486,7 +5549,7 @@
    "docs_url": "https://www.arcgis.com/home/item.html?id=2f8f522f630e4cf5b754ab9e4b64e37e",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/bts-ntad-marine-highways",
    "tasks": "ports; bts; ntad; marine-highways; short-sea-shipping; united-states; arcgis",
-   "last_verified": "2026-11-21",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -10719,6 +10782,27 @@
    "attribution": "Follow the Open Government Licence - Canada 2.0 attribution terms and credit the provider as the source."
   },
   {
+   "id": "cruisingearth-global-port-webcams-directory",
+   "name": "CruisingEarth Global Port & Maritime Webcams Directory",
+   "url": "https://www.cruisingearth.com/port-webcams/",
+   "licence": "Custom",
+   "licence_url": "https://www.cruisingearth.com/port-webcams/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked CruisingEarth Global Port & Maritime Webcams Directory page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "CruisingEarth public maritime webcam directory indexing live port and harbour cameras across the Americas, Europe, Asia-Pacific, and major shipping straits. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://www.cruisingearth.com/port-webcams/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/cruisingearth-global-port-webcams-directory",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; cruisingearth; global; port",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit CruisingEarth Global Port & Maritime Webcams Directory as the source."
+  },
+  {
    "id": "crypto-alert-bot",
    "name": "Crypto Price Alert Bot",
    "url": "",
@@ -10883,7 +10967,7 @@
    "docs_url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TBQ07/JSON-stat/2.0/en",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/cso-ireland-quarterly-port-tonnage",
    "tasks": "ports; port-statistics; tonnage; ireland; pxstat",
-   "last_verified": "2026-11-21",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and link the licence."
   },
   {
@@ -12756,6 +12840,27 @@
    "attribution": "Required: mention the source (Statistisches Bundesamt (Destatis))."
   },
   {
+   "id": "detroit-windsor-tunnel-border-traffic",
+   "name": "Detroit–Windsor Tunnel Live Traffic & Crossing Portal",
+   "url": "https://dwtunnel.com/",
+   "licence": "Custom",
+   "licence_url": "https://dwtunnel.com/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Detroit–Windsor Tunnel Live Traffic & Crossing Portal page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Official Detroit–Windsor Tunnel operator portal featuring live US–Canada under-river tunnel traffic status, border wait times, and crossing plaza camera views. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://dwtunnel.com/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/detroit-windsor-tunnel-border-traffic",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; detroit; windsor; tunnel",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Detroit–Windsor Tunnel Live Traffic & Crossing Portal as the source."
+  },
+  {
    "id": "deutsche-boerse-mifid-delayed",
    "name": "Deutsche Börse MiFID II delayed data (Xetra, Börse Frankfurt, Eurex)",
    "url": "https://mds.deutsche-boerse.com/mds-en/real-time-data/Delayed-data",
@@ -13277,7 +13382,7 @@
    "docs_url": "https://open.canada.ca/data/en/dataset/049770ef-6cb3-44ee-afc8-5d77d6200a12",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/dfo-floating-structures-pacific-northwest",
    "tasks": "ports; docks; port-infrastructure; canada; british-columbia; dfo",
-   "last_verified": "2026-11-21",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the Open Government Licence - Canada 2.0 attribution terms and credit the provider as the source."
   },
   {
@@ -13550,7 +13655,7 @@
    "docs_url": "https://open.canada.ca/data/en/dataset/262451e7-6416-47b5-8453-f31d212ea657",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/dfo-small-craft-harbours",
    "tasks": "ports; harbours; port-infrastructure; canada; dfo; arcgis",
-   "last_verified": "2026-11-21",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the Open Government Licence - Canada 2.0 attribution terms and credit the provider as the source."
   },
   {
@@ -14686,6 +14791,27 @@
    "tasks": "realtime; inland-ports; duisburg; germany; rss; non-commercial; realtime-ports",
    "last_verified": "2026-11-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
+  },
+  {
+   "id": "duluth-harborcam-aerial-lift-bridge",
+   "name": "Duluth Harbor Cam & Aerial Lift Bridge Live Cameras",
+   "url": "https://duluthharborcam.com/",
+   "licence": "Custom",
+   "licence_url": "https://duluthharborcam.com/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Duluth Harbor Cam & Aerial Lift Bridge Live Cameras page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Duluth Harbor Cam public maritime camera portal streaming live views of the Duluth Aerial Lift Bridge, Duluth Ship Canal, and Great Lakes bulk carrier arrivals and departures. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://duluthharborcam.com/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/duluth-harborcam-aerial-lift-bridge",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; duluth; harborcam; aerial",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Duluth Harbor Cam & Aerial Lift Bridge Live Cameras as the source."
   },
   {
    "id": "dvc",
@@ -16683,6 +16809,27 @@
    "attribution": "Required: \"Entur should be credited as the source with the text: Data made available by Entur + (logo)\"."
   },
   {
+   "id": "environment-canterbury-regional-river-webcams",
+   "name": "Environment Canterbury (NZ) Regional River & Coastal Webcams",
+   "url": "https://www.ecan.govt.nz/webcams",
+   "licence": "Custom",
+   "licence_url": "https://www.ecan.govt.nz/webcams",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Environment Canterbury (NZ) Regional River & Coastal Webcams page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Weather",
+   "domain": "Weather",
+   "type": "Dataset",
+   "description": "Official Environment Canterbury (ECan) regional environmental monitoring webcam directory covering Canterbury rivers, flood warning sites, and coastal stations in New Zealand. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://www.ecan.govt.nz/webcams",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/environment-canterbury-regional-river-webcams",
+   "tasks": "weather; cameras; webcams; environment; canterbury; regional; river",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Environment Canterbury (NZ) Regional River & Coastal Webcams as the source."
+  },
+  {
    "id": "eod-historical",
    "name": "EODHD (EOD Historical Data)",
    "url": "https://eodhd.com",
@@ -18317,7 +18464,7 @@
    "docs_url": "https://ec.europa.eu/eurostat/databrowser/view/mar_qg_qm_cwh/default/table",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/eurostat-goods-handled-main-ports-quarterly",
    "tasks": "ports; cargo; port-statistics; eu; eurostat",
-   "last_verified": "2026-11-21",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -18674,7 +18821,7 @@
    "docs_url": "https://ec.europa.eu/eurostat/databrowser/view/mar_sg_am_pw/default/table",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/eurostat-short-sea-shipping-top20-ports",
    "tasks": "ports; short-sea-shipping; port-statistics; eu; eurostat",
-   "last_verified": "2026-11-21",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -18758,7 +18905,7 @@
    "docs_url": "https://ec.europa.eu/eurostat/databrowser/view/mar_mg_am_pvh/default/table",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/eurostat-top20-eu-ports-containers",
    "tasks": "ports; containers; teu; port-statistics; eu; eurostat",
-   "last_verified": "2026-11-21",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -18779,7 +18926,7 @@
    "docs_url": "https://ec.europa.eu/eurostat/databrowser/view/mar_mg_aa_pwhd/default/table",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/eurostat-top20-eu-ports-goods",
    "tasks": "ports; cargo; port-statistics; eu; eurostat",
-   "last_verified": "2026-11-21",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -18800,7 +18947,7 @@
    "docs_url": "https://ec.europa.eu/eurostat/databrowser/view/mar_mp_aa_pphd/default/table",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/eurostat-top20-eu-ports-passengers",
    "tasks": "ports; passengers; port-statistics; eu; eurostat",
-   "last_verified": "2026-11-21",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -18863,7 +19010,7 @@
    "docs_url": "https://ec.europa.eu/eurostat/databrowser/view/mar_qg_qm_pvh/default/table",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/eurostat-top5-ports-teu-quarterly",
    "tasks": "ports; containers; teu; port-statistics; eu; eurostat",
-   "last_verified": "2026-11-21",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -19203,6 +19350,27 @@
    "attribution": "Credit the Federal Aviation Administration as the source."
   },
   {
+   "id": "faa-weathercams-aviation-camera-network",
+   "name": "FAA WeatherCams Aviation Camera Network",
+   "url": "https://weathercams.faa.gov/",
+   "licence": "Custom",
+   "licence_url": "https://weathercams.faa.gov/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked FAA WeatherCams Aviation Camera Network page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Official Federal Aviation Administration (FAA) WeatherCams portal delivering near-real-time aviation weather imagery across hundreds of airports, mountain passes, and airfields in Alaska, the contiguous US, Hawaii, Canada, and the Caribbean. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://weathercams.faa.gov/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/faa-weathercams-aviation-camera-network",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; faa; weathercams; aviation",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit FAA WeatherCams Aviation Camera Network as the source."
+  },
+  {
    "id": "factor-backtest",
    "name": "Factor Backtest Agent",
    "url": "",
@@ -19327,6 +19495,27 @@
    "tasks": "agriculture-food; historical-data; time-series; macro-economic; commodities",
    "last_verified": "2026-11-26",
    "attribution": "“FAO. [YYYY (year of last update)]. [Name of database: Name of dataset OR Name of database]. [Accessed on [DD Month YYYY]]. [URL] Licence: CC-BY-4.0.”"
+  },
+  {
+   "id": "farson-digital-watercams-uk-rivers",
+   "name": "Farson Digital Watercams UK & Ireland River Cameras",
+   "url": "https://www.farsondigitalwatercams.com/",
+   "licence": "Custom",
+   "licence_url": "https://www.farsondigitalwatercams.com/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Farson Digital Watercams UK & Ireland River Cameras page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Weather",
+   "domain": "Weather",
+   "type": "Dataset",
+   "description": "Farson Digital Watercams public river and waterway camera network providing live views of rivers, weirs, locks, and flood gauges across England, Scotland, Wales, and Ireland. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://www.farsondigitalwatercams.com/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/farson-digital-watercams-uk-rivers",
+   "tasks": "weather; cameras; webcams; farson; digital; watercams; rivers",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Farson Digital Watercams UK & Ireland River Cameras as the source."
   },
   {
    "id": "fas-status-of-world-nuclear-forces",
@@ -19516,6 +19705,27 @@
    "tasks": "rates; yield-curve; tips; real-yields; breakeven-inflation; federal-reserve; daily",
    "last_verified": "2026-12-07",
    "attribution": "Requested: cite the Board of Governors of the Federal Reserve System as the source."
+  },
+  {
+   "id": "federal-bridge-corporation-canada-crossings",
+   "name": "Federal Bridge Corporation Canada International Bridges",
+   "url": "https://federalbridge.ca/traffic/",
+   "licence": "Custom",
+   "licence_url": "https://federalbridge.ca/traffic/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Federal Bridge Corporation Canada International Bridges page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Official Federal Bridge Corporation Limited (FBCL) traffic portal linking live crossing conditions and camera views across Canada's international bridges including Thousand Islands, Seaway, Blue Water, and Sault Ste. Marie. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://federalbridge.ca/traffic/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/federal-bridge-corporation-canada-crossings",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; federal; bridge; corporation",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Federal Bridge Corporation Canada International Bridges as the source."
   },
   {
    "id": "federal-register-api",
@@ -21089,7 +21299,7 @@
    "docs_url": "https://data.gov.lv/dati/lv/dataset/multimodalo-ostu-kravu-datu-kopa",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/freeport-of-riga-multimodal-cargo",
    "tasks": "ports; cargo; intermodal; latvia; csv",
-   "last_verified": "2026-11-21",
+   "last_verified": "2026-12-23",
    "attribution": "Not required under CC0 1.0; crediting the provider as the source is good practice."
   },
   {
@@ -21406,6 +21616,27 @@
    "tasks": "tariffs; tariff-rate-quotas; quota-utilization; wheat; barley; grains; canada; tariffs-realtime",
    "last_verified": "2026-12-07",
    "attribution": "Credit Global Affairs Canada as the source."
+  },
+  {
+   "id": "galveston-port-ship-channel-webcams",
+   "name": "Galveston Island Seawall, Strand, Pier 21 & Cruise Webcams",
+   "url": "https://www.galveston.com/webcams/",
+   "licence": "Custom",
+   "licence_url": "https://www.galveston.com/webcams/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Galveston Island Seawall, Strand, Pier 21 & Cruise Webcams page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Galveston.com public live webcam network streaming island views from the Seawall, Strand, Pier 21, and Moody Gardens, including Cruise Cam (Harborside Dr) and Marina Cam. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://www.galveston.com/webcams/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/galveston-port-ship-channel-webcams",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; galveston; port",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Galveston Island Seawall, Strand, Pier 21 & Cruise Webcams as the source."
   },
   {
    "id": "gan-market-simulation",
@@ -31131,6 +31362,27 @@
    "attribution": "Required under CC BY 4.0: credit the provider as the source and link the licence."
   },
   {
+   "id": "mackinac-bridge-authority-live-webcams",
+   "name": "Mackinac Bridge Authority Live Bridge Webcams",
+   "url": "https://www.mackinacbridge.org/fares-traffic/bridge-cam/",
+   "licence": "Custom",
+   "licence_url": "https://www.mackinacbridge.org/fares-traffic/bridge-cam/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Mackinac Bridge Authority Live Bridge Webcams page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Official Mackinac Bridge Authority live webcam page displaying views of the five-mile suspension bridge connecting Michigan's Upper and Lower Peninsulas, including weather and roadway visibility. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://www.mackinacbridge.org/fares-traffic/bridge-cam/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/mackinac-bridge-authority-live-webcams",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; mackinac; bridge; authority",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Mackinac Bridge Authority Live Bridge Webcams as the source."
+  },
+  {
    "id": "macrostrat-api",
    "name": "Macrostrat API (geologic columns, units and maps)",
    "url": "https://macrostrat.org/api/v2/",
@@ -31484,7 +31736,7 @@
    "docs_url": "https://data.gov.ie/dataset/wave-buoy-brandon-bay-co-kerry-2020-present",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/marine-institute-brandon-bay-wave-buoy",
    "tasks": "weather; ireland; waves; ocean-observations; erddap",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and indicate any changes."
   },
   {
@@ -31505,7 +31757,7 @@
    "docs_url": "https://data.gov.ie/dataset/hydro-electricity-station",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/marine-institute-hydro-electricity-stations-ireland",
    "tasks": "energy; ireland; hydropower; energy-infrastructure; geospatial",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and indicate any changes."
   },
   {
@@ -31589,7 +31841,7 @@
    "docs_url": "https://data.gov.ie/dataset/north-east-atlantic-real-time-sea-surface-height",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/marine-institute-ne-atlantic-sea-surface-height-forecast",
    "tasks": "weather; ireland; ocean-model; sea-level; erddap",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and indicate any changes."
   },
   {
@@ -32597,7 +32849,7 @@
    "docs_url": "https://data.gov.ie/dataset/atlas-of-commercial-fisheries-around-ireland-fourth-edition-2024",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/mi-atlas-of-commercial-fisheries-ireland",
    "tasks": "ireland; fisheries; landings; gis",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and link the licence."
   },
   {
@@ -32618,7 +32870,7 @@
    "docs_url": "https://data.gov.ie/dataset/offshore-fishery-effort-by-gear-type",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/mi-offshore-fishery-effort-by-gear",
    "tasks": "ireland; fisheries; vms; fishing-effort",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and link the licence."
   },
   {
@@ -33122,7 +33374,7 @@
    "docs_url": "https://www.gov.uk/government/statistical-data-sets/fishing-quota-allocations-for-england-and-the-uk",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/mmo-fishing-quota-allocations",
    "tasks": "united-kingdom; fisheries; quota; allocations",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under Open Government Licence v3.0: credit the provider as the source and link the licence."
   },
   {
@@ -33143,7 +33395,7 @@
    "docs_url": "https://www.gov.uk/government/collections/landings-enriched-approach-for-positional-fisheries-data-leapfish",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/mmo-leapfish-positional-fisheries-data",
    "tasks": "united-kingdom; fisheries; vms; fishing-effort",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under Open Government Licence v3.0: credit the provider as the source and link the licence."
   },
   {
@@ -33164,7 +33416,7 @@
    "docs_url": "https://www.gov.uk/government/statistical-data-sets/quota-use-statistics",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/mmo-quota-use-statistics",
    "tasks": "united-kingdom; fisheries; quota; statistics",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under Open Government Licence v3.0: credit the provider as the source and link the licence."
   },
   {
@@ -33416,7 +33668,7 @@
    "docs_url": "https://open.canada.ca/data/en/dataset/f3f0312d-d28b-400c-b14a-28f51ff7f08a",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/msc50-north-atlantic-wave-hindcast",
    "tasks": "canada; waves; hindcast; north-atlantic",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under Open Government Licence – Canada 2.0: credit the provider as the source and link the licence."
   },
   {
@@ -35119,6 +35371,27 @@
    "tasks": "osint; company-data; alt-data",
    "last_verified": "2026-11-23",
    "attribution": ""
+  },
+  {
+   "id": "niagara-falls-bridge-commission-crossings",
+   "name": "Niagara Falls Bridge Commission Border Crossings Portal",
+   "url": "https://www.niagarafallsbridges.com/",
+   "licence": "Custom",
+   "licence_url": "https://www.niagarafallsbridges.com/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Niagara Falls Bridge Commission Border Crossings Portal page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Official Niagara Falls Bridge Commission portal providing live border crossing traffic conditions and bridge camera views for the Rainbow, Whirlpool Rapids, and Lewiston-Queenston US–Canada bridges. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://www.niagarafallsbridges.com/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/niagara-falls-bridge-commission-crossings",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; niagara; falls; bridge",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Niagara Falls Bridge Commission Border Crossings Portal as the source."
   },
   {
    "id": "nisat-small-arms-trade-database",
@@ -37280,7 +37553,7 @@
    "docs_url": "https://open.canada.ca/data/en/dataset/9326c193-879b-49fa-80a7-d2c5da37b44b",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/nrcan-esg-sensitivity-index-natural-resources",
    "tasks": "research-grey-literature; canada; natural-resources; environmental-sensitivity; stac",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the Open Government Licence - Canada 2.0 attribution terms and credit the provider as the source."
   },
   {
@@ -37301,7 +37574,7 @@
    "docs_url": "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/nrcan-fuel-consumption-ratings",
    "tasks": "canada; vehicles; fuel-economy; emissions",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under Open Government Licence – Canada 2.0: credit the provider as the source and link the licence."
   },
   {
@@ -37385,7 +37658,7 @@
    "docs_url": "https://open.canada.ca/data/en/dataset/8f387c74-a5d9-46ec-9aff-32bc8e0ff3b1",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/nrcan-major-projects-office-referred-projects",
    "tasks": "global-macro; canada; major-projects; infrastructure; regulatory-approvals",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the Open Government Licence - Canada 2.0 attribution terms and credit the provider as the source."
   },
   {
@@ -37406,7 +37679,7 @@
    "docs_url": "https://open.canada.ca/data/en/dataset/216ed244-4415-49f7-ae92-e6b99670883e",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/nrcan-pacific-offshore-wind-technical-resource-assessment",
    "tasks": "energy; canada; offshore-wind; resource-assessment; esri-rest",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the Open Government Licence - Canada 2.0 attribution terms and credit the provider as the source."
   },
   {
@@ -37427,7 +37700,7 @@
    "docs_url": "https://open.canada.ca/data/en/dataset/1d912ea1-919b-449d-8e8b-eb6a2313a401",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/nrcan-remote-communities-energy-database",
    "tasks": "energy; canada; remote-communities; electricity; esri-rest",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the Open Government Licence - Canada 2.0 attribution terms and credit the provider as the source."
   },
   {
@@ -37448,7 +37721,7 @@
    "docs_url": "https://open.canada.ca/data/en/dataset/706a6d1a-df8e-40e3-8e0c-94211025c528",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/nrcan-zevip-evafidi-chri-funded-charging-projects",
    "tasks": "energy; canada; ev-charging; hydrogen; public-funding; esri-rest",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the Open Government Licence - Canada 2.0 attribution terms and credit the provider as the source."
   },
   {
@@ -37721,7 +37994,7 @@
    "docs_url": "https://data.gov.ie/dataset/national-public-transport-access-nodes-naptan",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/nta-ireland-naptan-access-nodes",
    "tasks": "transport-shipping; ireland; public-transport; stops; reference-data",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and indicate any changes."
   },
   {
@@ -39065,7 +39338,7 @@
    "docs_url": "https://data.ontario.ca/dataset/energy-use-and-greenhouse-gas-emissions-for-the-broader-public-sector",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/ontario-broader-public-sector-energy-ghg",
    "tasks": "energy; canada; ontario; public-sector; emissions",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under OGL-Ontario 1.0: acknowledge the source and include the licence attribution statement."
   },
   {
@@ -39128,7 +39401,7 @@
    "docs_url": "https://data.ontario.ca/dataset/crown-timber-charges-for-forestry-companies",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/ontario-crown-timber-charges-stumpage",
    "tasks": "agriculture-food; canada; ontario; forestry; prices",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under OGL-Ontario 1.0: acknowledge the source and include the licence attribution statement."
   },
   {
@@ -39401,7 +39674,7 @@
    "docs_url": "https://data.ontario.ca/dataset/forest-resource-mills",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/ontario-forest-resource-processing-mills",
    "tasks": "agriculture-food; canada; ontario; forestry; facilities",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under OGL-Ontario 1.0: acknowledge the source and include the licence attribution statement."
   },
   {
@@ -39464,7 +39737,7 @@
    "docs_url": "https://data.ontario.ca/dataset/gross-domestic-product-by-manufacturing-industries",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/ontario-gdp-by-manufacturing-industry",
    "tasks": "global-macro; canada; ontario; gdp; manufacturing",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under OGL-Ontario 1.0: acknowledge the source and include the licence attribution statement."
   },
   {
@@ -39611,7 +39884,7 @@
    "docs_url": "https://data.ontario.ca/dataset/service-territory-boundaries-of-ontario-natural-gas-distributors",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/ontario-natural-gas-distributor-service-areas",
    "tasks": "energy; canada; ontario; natural-gas; geospatial",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under OGL-Ontario 1.0: acknowledge the source and include the licence attribution statement."
   },
   {
@@ -39632,7 +39905,7 @@
    "docs_url": "https://data.ontario.ca/dataset/northwest-greater-toronto-area-transmission-corridor-study-area",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/ontario-northwest-gta-transmission-corridor",
    "tasks": "energy; canada; ontario; transmission; energy-planning",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under OGL-Ontario 1.0: acknowledge the source and include the licence attribution statement."
   },
   {
@@ -39863,7 +40136,7 @@
    "docs_url": "https://data.ontario.ca/dataset/fuels-price-survey-information",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/ontario-weekly-fuel-prices",
    "tasks": "transport-shipping; canada; ontario; fuel-prices; weekly",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under OGL-Ontario 1.0: acknowledge the source and include the licence attribution statement."
   },
   {
@@ -41081,7 +41354,7 @@
    "docs_url": "https://odims.ospar.org/en/",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/ospar-odims",
    "tasks": "north-east-atlantic; marine-environment; geoserver; wfs",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Not required under CC0 1.0; crediting the provider as the source is good practice."
   },
   {
@@ -41858,7 +42131,7 @@
    "docs_url": "https://data.overheid.nl/dataset/50132-faciliteiten-voor-productie-en-industrie---winning-van-delfstoffen---rev",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/pdok-production-facilities-external-safety-rev",
    "tasks": "osint; netherlands; industrial-facilities; hazardous-substances; inspire",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Not required under CC0 1.0; crediting the provider is good practice."
   },
   {
@@ -41881,6 +42154,27 @@
    "tasks": "netherlands; rail; ogc-api",
    "last_verified": "2026-11-25",
    "attribution": "Not required under CC0 1.0; crediting the provider as the source is good practice."
+  },
+  {
+   "id": "peace-bridge-buffalo-fort-erie-cameras",
+   "name": "Peace Bridge (Buffalo–Fort Erie) Traffic Cameras",
+   "url": "https://www.peacebridge.com/media-room/traffic-cameras/",
+   "licence": "Custom",
+   "licence_url": "https://www.peacebridge.com/media-room/traffic-cameras/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Peace Bridge (Buffalo–Fort Erie) Traffic Cameras page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Official Buffalo and Fort Erie Public Bridge Authority traffic camera portal displaying live views of US-bound and Canada-bound inspection plazas and approaches on the Peace Bridge. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://www.peacebridge.com/media-room/traffic-cameras/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/peace-bridge-buffalo-fort-erie-cameras",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; peace; bridge; buffalo",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Peace Bridge (Buffalo–Fort Erie) Traffic Cameras as the source."
   },
   {
    "id": "pegelonline-wsv-water-levels",
@@ -42702,6 +42996,27 @@
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
+   "id": "port-of-hamburg-teufelsbrueck-webcam",
+   "name": "Port of Hamburg Teufelsbrück Live Maritime Webcam",
+   "url": "https://www.hafen-hamburg.de/en/experience/webcam-teufelsbrueck/",
+   "licence": "Custom",
+   "licence_url": "https://www.hafen-hamburg.de/en/experience/webcam-teufelsbrueck/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Port of Hamburg Teufelsbrück Live Maritime Webcam page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Official Port of Hamburg Marketing (hafen-hamburg.de) live webcam at Teufelsbrück showing Elbe fairway shipping, container terminals, and expected vessel movements. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://www.hafen-hamburg.de/en/experience/webcam-teufelsbrueck/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/port-of-hamburg-teufelsbrueck-webcam",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; port; hamburg; teufelsbrueck",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Port of Hamburg Teufelsbrück Live Maritime Webcam as the source."
+  },
+  {
    "id": "port-of-hanko-live-webcam",
    "name": "Port of Hanko Live Harbour Webcam",
    "url": "https://portofhanko.fi/satamat/webcam/",
@@ -42954,6 +43269,27 @@
    "attribution": "Credit Port of Mariehamn as the source."
   },
   {
+   "id": "port-of-montreal-realtime-cameras",
+   "name": "Port of Montreal Real-Time Terminal & Gate Cameras",
+   "url": "https://www.port-montreal.com/en/goods/real-time/cameras",
+   "licence": "Custom",
+   "licence_url": "https://www.port-montreal.com/en/goods/real-time/cameras",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Port of Montreal Real-Time Terminal & Gate Cameras page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Official Montreal Port Authority real-time cameras page showing live terminal entrance and truck queue conditions along the St. Lawrence corridor. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://www.port-montreal.com/en/goods/real-time/cameras",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/port-of-montreal-realtime-cameras",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; port; montreal; realtime",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Port of Montreal Real-Time Terminal & Gate Cameras as the source."
+  },
+  {
    "id": "port-of-oakland-container-statistics",
    "name": "Port of Oakland / Oakland Seaport container statistics (TEU)",
    "url": "https://www.oaklandseaport.com/business/facts-figures",
@@ -43080,6 +43416,27 @@
    "attribution": "Credit Port of South Louisiana as the source."
   },
   {
+   "id": "port-of-tauranga-live-webcams",
+   "name": "Port of Tauranga (New Zealand) Live Port Webcams",
+   "url": "https://www.port-tauranga.co.nz/operations/web-cams/",
+   "licence": "Custom",
+   "licence_url": "https://www.port-tauranga.co.nz/operations/web-cams/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Port of Tauranga (New Zealand) Live Port Webcams page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Official Port of Tauranga Limited operations webcam page displaying live views of New Zealand's largest container port, berths, and harbour entrance. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://www.port-tauranga.co.nz/operations/web-cams/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/port-of-tauranga-live-webcams",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; port; tauranga",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Port of Tauranga (New Zealand) Live Port Webcams as the source."
+  },
+  {
    "id": "port-of-thessaloniki-thpa-news-rss",
    "name": "Port of Thessaloniki news and announcements RSS (ThPA S.A.)",
    "url": "https://www.thpa.gr/feed/",
@@ -43185,6 +43542,27 @@
    "attribution": "Credit Port of Turku as the source."
   },
   {
+   "id": "port-of-vancouver-terminal-gate-webcams",
+   "name": "Port of Vancouver Live Terminal & Gate Webcams",
+   "url": "https://ehub.portvancouver.com/Webcams/",
+   "licence": "Custom",
+   "licence_url": "https://ehub.portvancouver.com/Webcams/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Port of Vancouver Live Terminal & Gate Webcams page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Official Vancouver Fraser Port Authority eHub webcam page providing live views of Centerm, Vanterm, Alliance Grain Terminal crossing, Clark Drive overpass, and Commissioner Street port corridors. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://ehub.portvancouver.com/Webcams/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/port-of-vancouver-terminal-gate-webcams",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; port; vancouver; terminal",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Port of Vancouver Live Terminal & Gate Webcams as the source."
+  },
+  {
    "id": "port-of-venice-throughput-statistics",
    "name": "AdSP Mare Adriatico Settentrionale (Ports of Venice and Chioggia) quarterly throughput statistics (ESPO)",
    "url": "https://www.port.venice.it/offerta-portuale/i-porti/statistiche/",
@@ -43204,6 +43582,27 @@
    "tasks": "ports; port-statistics; italy; veneto; venice; chioggia; espo; teu",
    "last_verified": "2026-12-02",
    "attribution": "Credit AdSP Mare Adriatico Settentrionale as the source."
+  },
+  {
+   "id": "port-olimpic-barcelona-webcams",
+   "name": "Port Olímpic Barcelona Live Harbour Webcam",
+   "url": "https://portolimpic.barcelona/en/weather-and-webcams/webcam-llevant",
+   "licence": "Custom",
+   "licence_url": "https://portolimpic.barcelona/en/weather-and-webcams/webcam-llevant",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Port Olímpic Barcelona Live Harbour Webcam page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Official Port Olímpic Barcelona (B:SM) live webcam and marine weather page overlooking the Llevant breakwater, harbour entrance, and Mediterranean coastal conditions. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://portolimpic.barcelona/en/weather-and-webcams/webcam-llevant",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/port-olimpic-barcelona-webcams",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; port; olimpic; barcelona",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Port Olímpic Barcelona Live Harbour Webcam as the source."
   },
   {
    "id": "port-tampa-bay-news-rss",
@@ -44023,6 +44422,27 @@
    "tasks": "transport-shipping; public-transport; gtfs; timetables; australia",
    "last_verified": "2026-12-02",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and link the licence."
+  },
+  {
+   "id": "ptztv-global-port-harbor-webcam-network",
+   "name": "PTZtv Global Cruise & Commercial Port Webcam Network",
+   "url": "https://www.ptztv.com/",
+   "licence": "Custom",
+   "licence_url": "https://www.ptztv.com/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked PTZtv Global Cruise & Commercial Port Webcam Network page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Freemium",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "PTZtv public port and aviation webcam network operating live streaming cameras across major ports including NY Harbor, PortMiami, Port Everglades, Port Canaveral, Key West, Juneau, Nassau, Bermuda, and SXM Maho Beach. Free public streams with optional paid premium perks (Freemium). Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free public webcam streams; optional paid PTZtv Premium / PTZtv One subscriptions offer ad-free viewing.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://www.ptztv.com/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/ptztv-global-port-harbor-webcam-network",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; ptztv; global; port",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit PTZtv Global Cruise & Commercial Port Webcam Network as the source."
   },
   {
    "id": "pubchem-pug-rest",
@@ -44903,7 +45323,7 @@
    "docs_url": "https://www.data.qld.gov.au/api/3/action/package_show?id=coastal-data-system-near-real-time-storm-tide-data",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/qld-coastal-data-system-storm-tide",
    "tasks": "australia; storm-tide; water-levels; ckan",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and link the licence."
   },
   {
@@ -44924,7 +45344,7 @@
    "docs_url": "https://www.qld.gov.au/environment/coasts-waterways/beach/monitoring",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/qld-coastal-data-system-waves",
    "tasks": "australia; waves; buoys; ckan",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and link the licence."
   },
   {
@@ -44966,7 +45386,7 @@
    "docs_url": "https://www.data.qld.gov.au/api/3/action/package_show?id=cairns-tide-gauge-archived-interval-recordings",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/qld-tmr-tide-gauge-data",
    "tasks": "australia; tides; ports; ckan",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and link the licence."
   },
   {
@@ -45995,7 +46415,7 @@
    "docs_url": "https://data.gov.ie/dataset/excise-licences",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/revenue-ireland-excise-licences",
    "tasks": "money-flows; ireland; excise; licensing; tax-statistics",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and indicate any changes."
   },
   {
@@ -46163,7 +46583,7 @@
    "docs_url": "https://data.gov.ie/dataset/vehicle-registration-tax",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/revenue-ireland-vehicle-registration-tax",
    "tasks": "money-flows; ireland; vehicle-registrations; vehicle-tax; tax-statistics",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and indicate any changes."
   },
   {
@@ -47402,7 +47822,7 @@
    "docs_url": "https://data.gov.au/data/dataset/mineral-drillholes-petroleum-and-geothermal-wells",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/sa-mineral-drillholes-petroleum-geothermal-wells",
    "tasks": "energy; australia; south-australia; drillholes; petroleum",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 3.0 AU: credit the provider as the source and indicate any changes."
   },
   {
@@ -47574,6 +47994,27 @@
    "attribution": "Required (CC BY-SA 4.0)."
   },
   {
+   "id": "sault-ste-marie-soo-locks-webcams",
+   "name": "Sault Ste Marie & Soo Locks Live Webcams",
+   "url": "https://saultstemarie.com/media/webcams/",
+   "licence": "Custom",
+   "licence_url": "https://saultstemarie.com/media/webcams/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked Sault Ste. Marie & Soo Locks Live Webcams page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "Sault Ste. Marie public webcam directory streaming live views of the Soo Locks complex, St. Marys River freighter transits, and harbour approaches between Lakes Superior and Huron. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://saultstemarie.com/media/webcams/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/sault-ste-marie-soo-locks-webcams",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; sault; ste; marie",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit Sault Ste. Marie & Soo Locks Live Webcams as the source."
+  },
+  {
    "id": "scb-statistical-database-api",
    "name": "Statistics Sweden Statistical Database API (PxWebApi)",
    "url": "https://www.scb.se/en/services/open-data-api/",
@@ -47633,7 +48074,7 @@
    "docs_url": "https://www.gov.scot/collections/scottish-fish-farm-production-surveys/",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/scotgov-fish-farm-production-survey",
    "tasks": "scotland; aquaculture; salmon; statistics",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under Open Government Licence v3.0: credit the provider as the source and link the licence."
   },
   {
@@ -47654,7 +48095,7 @@
    "docs_url": "https://www.gov.scot/collections/sea-fisheries-statistics/",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/scotgov-sea-fisheries-statistics",
    "tasks": "scotland; fisheries; landings; statistics",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under Open Government Licence v3.0: credit the provider as the source and link the licence."
   },
   {
@@ -47738,7 +48179,7 @@
    "docs_url": "https://data.gov.ie/dataset/sei01-energy-balance",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/seai-energy-statistics-pxstat",
    "tasks": "ireland; energy-statistics; energy-balance; pxstat",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and link the licence."
   },
   {
@@ -48158,7 +48599,7 @@
    "docs_url": "https://www.sec.gov/about/rss-feeds",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/sec-rss",
    "tasks": "news; rss; event-data; real-time; osint",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Requested: \"Please consider appropriate citation to the SEC as the source.\" Do not imply SEC affiliation or approval, and do not reuse the SEC seal, logos or artwork."
   },
   {
@@ -49754,7 +50195,7 @@
    "docs_url": "https://data.sa.gov.au/data/dataset/biodiversity-mapping-interim",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/south-australia-biodiversity-mapping-interim",
    "tasks": "osint; australia; south-australia; biodiversity; geospatial",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and indicate any changes."
   },
   {
@@ -49775,7 +50216,7 @@
    "docs_url": "https://data.sa.gov.au/data/dataset/vegetation-heritage-agreements",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/south-australia-native-vegetation-heritage-agreements",
    "tasks": "agriculture-food; australia; south-australia; conservation; geospatial",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and indicate any changes."
   },
   {
@@ -51585,6 +52026,27 @@
    "attribution": ""
   },
   {
+   "id": "streamtimelive-soo-locks-great-lakes",
+   "name": "StreamTime LIVE Soo Locks & Great Lakes Shipping Cameras",
+   "url": "https://streamtimelive.com/soo-locks/",
+   "licence": "Custom",
+   "licence_url": "https://streamtimelive.com/soo-locks/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked StreamTime LIVE Soo Locks & Great Lakes Shipping Cameras page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Transport & Shipping",
+   "domain": "Transport & Shipping",
+   "type": "Dataset",
+   "description": "StreamTime LIVE public maritime camera feed covering freighter lockages at the Soo Locks in Sault Ste. Marie, Michigan, with live St. Marys River shipping views. Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://streamtimelive.com/soo-locks/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/streamtimelive-soo-locks-great-lakes",
+   "tasks": "transport-shipping; geospatial; cameras; webcams; streamtimelive; soo; locks",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit StreamTime LIVE Soo Locks & Great Lakes Shipping Cameras as the source."
+  },
+  {
    "id": "string-db-api",
    "name": "STRING Protein-Protein Interaction API",
    "url": "https://string-db.org/",
@@ -52883,7 +53345,7 @@
    "docs_url": "https://open.canada.ca/data/en/dataset/e7bd909b-b794-4437-ae79-1a1116c4c7ef",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/tc-marine-technical-review-board-decisions",
    "tasks": "canada; shipping; regulation; vessels",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under Open Government Licence – Canada 2.0: credit the provider as the source and link the licence."
   },
   {
@@ -53051,7 +53513,7 @@
    "docs_url": "https://open.canada.ca/data/en/dataset/94fc74d6-9b9a-4c2e-9c6c-45a5092453aa",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/termium-plus-terminology-data-bank",
    "tasks": "osint; canada; terminology; translation; bilingual",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the Open Government Licence - Canada 2.0 attribution terms and credit the provider as the source."
   },
   {
@@ -55445,7 +55907,7 @@
    "docs_url": "https://www.gov.uk/government/statistical-data-sets/seafarer-statistics-sfr",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/uk-dft-seafarer-statistics",
    "tasks": "united-kingdom; seafarers; shipping; statistics",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -55886,7 +56348,7 @@
    "docs_url": "https://www.gov.uk/government/collections/search-and-rescue-helicopter-statistics",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/uk-search-and-rescue-helicopter-statistics",
    "tasks": "united-kingdom; search-and-rescue; maritime-safety; statistics",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under Open Government Licence v3.0: credit the provider as the source and link the licence."
   },
   {
@@ -57146,7 +57608,7 @@
    "docs_url": "https://www.arcgis.com/home/item.html?id=a2db0e269fe94050a342f4c70f232f86",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/usace-inland-lateral-buoys",
    "tasks": "ports; usace; inland-waterways; buoys; navigation-aids; united-states; arcgis",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -57188,7 +57650,7 @@
    "docs_url": "https://www.arcgis.com/home/item.html?id=23d91bd988ac4fc9943128965bddfa37",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/usace-navigation-facilities-docks",
    "tasks": "ports; usace; port-infrastructure; docks; terminals; united-states; arcgis",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -57209,7 +57671,7 @@
    "docs_url": "https://www.arcgis.com/home/item.html?id=78ef8693f30b40b980737c561ce6b103",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/usace-navigation-locks",
    "tasks": "ports; usace; inland-waterways; locks; united-states; arcgis",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -57230,7 +57692,7 @@
    "docs_url": "https://www.arcgis.com/home/item.html?id=16d570a7aa054943aabf52b0032a3b57",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/usace-principal-ports",
    "tasks": "ports; usace; port-statistics; tonnage; united-states; arcgis",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -57272,7 +57734,7 @@
    "docs_url": "https://www.arcgis.com/home/item.html?id=2f90f830c8f641b59353ac5ce128da7a",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/usace-waterway-link-tonnages",
    "tasks": "ports; usace; inland-waterways; tonnage; freight; united-states; arcgis",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Follow the provider's terms (see the licence note) and credit the provider as the source."
   },
   {
@@ -57841,6 +58303,27 @@
    "tasks": "defence; critical-minerals; supply-chain; mining; gis",
    "last_verified": "2026-12-08",
    "attribution": "Credit the U.S. Geological Survey (USGS) as the source."
+  },
+  {
+   "id": "usgs-hivis-hydrologic-river-cameras",
+   "name": "USGS Hydrologic Imagery Visualization & Information System (HIVIS)",
+   "url": "https://apps.usgs.gov/hivis/",
+   "licence": "Custom",
+   "licence_url": "https://apps.usgs.gov/hivis/",
+   "licence_note": "Custom (Needs review): no standalone open-data reuse licence was verified on the linked USGS Hydrologic Imagery Visualization & Information System (HIVIS) page (re-checked 2026-12-26). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
+   "auth": "none",
+   "badge": "Free",
+   "category": "Weather",
+   "domain": "Weather",
+   "type": "Dataset",
+   "description": "Official US Geological Survey (USGS) HIVIS public dashboard displaying live hydrologic still and timelapse cameras across US rivers, locks, dams, and streamgages (e.g., Mohawk River Lock 9). Custom, Needs review, link-only. Latest release: Live infrastructure camera portal (re-checked 2026-12-26). Update frequency: Live.",
+   "free_tier_limits": "Free keyless public access.",
+   "rate_limits": "Not stated.",
+   "docs_url": "https://apps.usgs.gov/hivis/",
+   "signal_lab_url": "https://signal-lab.qdt.ai/datasets/usgs-hivis-hydrologic-river-cameras",
+   "tasks": "weather; cameras; webcams; usgs; hivis; hydrologic; river",
+   "last_verified": "2026-12-26",
+   "attribution": "Credit USGS Hydrologic Imagery Visualization & Information System (HIVIS) as the source."
   },
   {
    "id": "usgs-landsat-m2m",
@@ -59582,7 +60065,7 @@
    "docs_url": "https://discover.data.vic.gov.au/dataset/whole-fleet-vehicle-registration-snapshot-by-postcode",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/victoria-vehicle-registrations-by-postcode",
    "tasks": "transport-shipping; australia; victoria; vehicle-registrations; fuel-type",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and indicate any changes."
   },
   {
@@ -59750,7 +60233,7 @@
    "docs_url": "https://catalogue.data.wa.gov.au/dataset/navigation-aids-dot",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/wa-dot-marine-slip-layers",
    "tasks": "australia; aids-to-navigation; ports; arcgis",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and link the licence."
   },
   {
@@ -59771,7 +60254,7 @@
    "docs_url": "https://catalogue.data.wa.gov.au/dataset/tide-stations",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/wa-dot-tide-data",
    "tasks": "australia; tides; water-levels; s3",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and link the licence."
   },
   {
@@ -59792,7 +60275,7 @@
    "docs_url": "https://catalogue.data.wa.gov.au/dataset/wave-stations",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/wa-dot-wave-data",
    "tasks": "australia; waves; buoys; s3",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and link the licence."
   },
   {
@@ -59813,7 +60296,7 @@
    "docs_url": "https://catalogue.data.wa.gov.au/dataset/shipwrecks",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/wa-museum-shipwrecks",
    "tasks": "australia; shipwrecks; maritime-archaeology; arcgis",
-   "last_verified": "2026-11-20",
+   "last_verified": "2026-12-23",
    "attribution": "Required under CC BY 4.0: credit the provider as the source and link the licence."
   },
   {
