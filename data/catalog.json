@@ -2,7 +2,7 @@
  "meta": {
   "source": "https://signal-lab.qdt.ai/api/mcp",
   "tool": "export_catalog",
-  "generated": "2026-12-31T22:21:50.410Z",
+  "generated": "2027-01-02T05:51:13.934Z",
   "count": 4211,
   "notice": "Information presented for educational purposes only. Free tiers, limits, and licenses belong to the providers and may change. Users must verify and follow each provider's terms.",
   "licence": "CC BY 4.0 for the compilation; each source keeps its own licence (see licence columns)"
@@ -88196,15 +88196,15 @@
    "licence_note": "Custom (Needs review): public camera views are accessible without a key on Africam Live African Reserve & Waterhole Cameras, with paid or member tiers noted on the site (checked 2026-12-30). Check the publisher's terms before reuse or redistribution. Signal Lab links only.",
    "auth": "none",
    "badge": "Freemium",
-   "category": "Transport & Shipping",
-   "domain": "Transport & Shipping",
+   "category": "Weather",
+   "domain": "Weather",
    "type": "Dataset",
-   "description": "Public South African webcam portal (Africam Live African Reserve & Waterhole Cameras) showing live airport, harbour. Custom, Needs review, link-only. Latest release: Live public camera page (verified 2026-12-30). Update frequency: Live.",
+   "description": "Africam live wildlife camera network at waterholes, rivers and safari lodges in South Africa, Botswana, Zimbabwe, Tanzania and other African countries. Custom, Needs review, link-only. Latest release: Live public camera page (verified 2026-12-30). Update frequency: Live.",
    "free_tier_limits": "Free keyless public access (paid tiers available).",
    "rate_limits": "Not stated.",
    "docs_url": "https://www.africam.com/",
    "signal_lab_url": "https://signal-lab.qdt.ai/datasets/za-africam-live",
-   "tasks": "transport-shipping; geospatial; cameras; webcams; za; africam; live",
+   "tasks": "weather; geospatial; cameras; webcams; za; africam; live; wildlife; nature",
    "last_verified": "2026-12-30",
    "attribution": "Credit Africam Live African Reserve & Waterhole Cameras as the source."
   },
